@@ -1,0 +1,22 @@
+{
+  "matchmaking": {
+    "minWaitMs": 2000,
+    "maxWaitMs": 8000,
+    "longWaitChance": 0.1,
+    "longMinMs": 10000,
+    "longMaxMs": 15000
+  },
+  "eloSpread": 150,
+  "startElo": 1000,
+  "coins": {
+    "win": 10,
+    "draw": 4,
+    "loss": 1,
+    "rankedBonus": 5
+  },
+  "catalogUrl": "",
+  "ads": {
+    "rewardedAndroid": "ca-app-pub-3012411444875177/6225358849",
+    "rewardedIos": "ca-app-pub-3012411444875177/5680619275"
+  }
+}
